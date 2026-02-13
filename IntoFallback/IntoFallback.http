@@ -1,0 +1,6 @@
+@IntoFallback_HostAddress = http://localhost:5092
+
+GET {{IntoFallback_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

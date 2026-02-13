@@ -1,0 +1,14 @@
+@SanitizationAPI_HostAddress = http://localhost:5023
+
+POST {{SanitizationAPI_HostAddress}}/people
+Content-Type: application/json
+
+{
+    "Name": "   Juan    Carlos   Rosales  Rodriguez  ",
+    "Email": "PanchO.sancheZ@HotmaIl.com",
+    "Phone": "  555-123-4567   ",
+    "Description": "   This is a 3sample  || description 232323 5544 ´´ á  with extra spaces. ,,..  ",
+    "Content": "<div><h1>Hola</h1><script>alert('hack');</script><p>Un texto sin igual</p><script>console.log('otro script');</script></div>"
+}
+
+###

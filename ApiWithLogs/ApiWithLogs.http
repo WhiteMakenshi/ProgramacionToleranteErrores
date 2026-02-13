@@ -1,0 +1,22 @@
+@ApiWithLogs_HostAddress = http://localhost:5198
+
+GET {{ApiWithLogs_HostAddress}}/hi
+Accept: application/json
+
+###
+
+POST {{ApiWithLogs_HostAddress}}/checktotal
+Content-Type: application/json
+
+{
+  "detail": [
+    {
+      "idProduct": 1,
+      "Quantity": 5
+    },
+    {
+      "idProduct": 2,
+      "Quantity": 8
+    }
+  ]
+}
